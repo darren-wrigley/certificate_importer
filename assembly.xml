@@ -6,24 +6,23 @@
     <formats>
         <format>zip</format>
     </formats>
-    <fileSets>
-        <fileSet>
-            <directory>target</directory>
-            <includes>
-                <include>${project.build.directory}/${project.artifactId}-${project.version}.jar</include>
-            </includes>
-            <outputDirectory>/</outputDirectory>
-        </fileSet>
-    </fileSets>
     <files>
+        <file>
+            <source>${project.build.directory}/${project.artifactId}-${project.version}.jar</source>
+            <outputDirectory>/</outputDirectory>
+            <fileMode>0644</fileMode>
+        </file>
         <file>
             <source>README.md</source>
             <fileMode>0644</fileMode>
         </file>
         <file>
-            <source>${project.build.directory}/${project.artifactId}-${project.version}-jar-with-dependencies.jar</source>
-            <fileMode>0777</fileMode>
-            <destName>${project.artifactId}-${project.version}.jar</destName>
+            <source>LICENSE</source>
+            <fileMode>0644</fileMode>
+        </file>
+        <file>
+            <source>NOTICE</source>
+            <fileMode>0644</fileMode>
         </file>
     </files>
 </assembly>
